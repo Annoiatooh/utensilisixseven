@@ -1,0 +1,13 @@
+name: UtensiliRP
+version: 1.0
+main: it.tuoserver.utensilirp.UtensiliRP
+api-version: '1.20'
+commands:
+  utensili:
+    description: Apre il menu degli utensili Roleplay
+    usage: /utensili
+    permission: utensili.use
+permissions:
+  utensili.use:
+    description: Permette di aprire la GUI degli utensili
+    default: op
